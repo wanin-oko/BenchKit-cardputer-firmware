@@ -37,8 +37,6 @@ The keys are the same in every tool:
 | Utilities | Bench calculator (LED resistor, divider, RC, 555, colour bands, Ohm's law, E-series), log viewer, pinout |
 | System | Settings (brightness, sound), system info |
 
-Every feature of the original BruceJS scripts is included natively.
-
 ## Sniffer details
 
 The sniffers use an edge-capture engine (`src/capture.cpp`). It records every level change with a CPU-cycle timestamp of about 4 ns. Each capture window runs with interrupts disabled and is capped at 120 ms. Practical limits are about 400 kHz for I2C and about 1 MHz for SPI SCK.
